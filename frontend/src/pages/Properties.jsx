@@ -198,7 +198,7 @@ function Properties() {
     <div className="page-container">
       <h2 className="section-title">🏠 Danh sách bất động sản</h2>
       <p className="section-subtitle">
-        Tìm nhà bán và nhà cho thuê tại TP.HCM với giao diện gọn, rõ và dễ lọc.
+        Tìm nhà bán và nhà cho thuê tại TP.HCM
       </p>
 
       <div className="toolbar">
